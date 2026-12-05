@@ -1,544 +1,314 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>مكتبة حراء الإلكترونية | HIRAE Ebook</title>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@500;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مكتبة حراء الإلكترونية | HIRAE Ebook</title>
+<meta name="description" content="مكتبة حراء الإلكترونية: كتب عربية مجانية بصيغة PDF من إعداد فريق حراء، معاينة وتحميل مباشر مع اقتباسات وأفكار كل كتاب.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#f4efe2">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://ebook.hirae.org/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='44' fill='%23f0c46a'/%3E%3Ccircle cx='50' cy='50' r='16' fill='%23fff6d8'/%3E%3C/svg%3E">
 
-        :root {
-            --bg-primary: #faf6f0;
-            --bg-secondary: #ffffff;
-            --text-primary: #2c241a;
-            --text-secondary: #6b5a48;
-            --accent: #c49a6c;
-            --accent-dark: #a0764a;
-            --header-bg: #1f2a1b;
-            --header-text: #f5e7d9;
-            --card-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.1);
-            --border-light: #e8dccc;
-        }
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:site_name" content="HIRAE Ebook">
+<meta property="og:title" content="مكتبة حراء الإلكترونية | HIRAE Ebook">
+<meta property="og:description" content="كتب عربية مجانية بصيغة PDF من إعداد فريق حراء، معاينة وتحميل مباشر.">
+<meta property="og:url" content="https://ebook.hirae.org/">
+<meta property="og:image" content="https://blogger.googleusercontent.com/img/a/AVvXsEhBZ0FxaY6ViIYcp6OjCyJkIRYVJda-4zFPSvg_7KMhex4TV4Wm4ByUbe1r_PUeaSSCiTca4UTlUKmMgzfffFdqigAL8wB5Nlm_lib2huskUtIlRQpJ6YH5G0R7W5QEdaTElowipqJ2AqM6pvz7un4F-MMJ0MwdkUNRNnGfCpHOxTqsHXO2azfXrGfgBS4=s1200">
+<meta name="twitter:card" content="summary_large_image">
 
-        body.dark {
-            --bg-primary: #1a1a2e;
-            --bg-secondary: #16213e;
-            --text-primary: #eee5e0;
-            --text-secondary: #b8a99a;
-            --accent: #e2a76f;
-            --accent-dark: #c48a4a;
-            --header-bg: #0f3460;
-            --header-text: #e8e2d8;
-            --card-shadow: 0 20px 35px -12px rgba(0, 0, 0, 0.4);
-            --border-light: #2a2a4a;
-        }
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdnjs.cloudflare.com">
+<link rel="preload" as="image" fetchpriority="high" media="(min-width:769px)" href="https://blogger.googleusercontent.com/img/a/AVvXsEhBZ0FxaY6ViIYcp6OjCyJkIRYVJda-4zFPSvg_7KMhex4TV4Wm4ByUbe1r_PUeaSSCiTca4UTlUKmMgzfffFdqigAL8wB5Nlm_lib2huskUtIlRQpJ6YH5G0R7W5QEdaTElowipqJ2AqM6pvz7un4F-MMJ0MwdkUNRNnGfCpHOxTqsHXO2azfXrGfgBS4=s1600">
+<link rel="preload" as="image" fetchpriority="high" media="(max-width:768px)" href="https://blogger.googleusercontent.com/img/a/AVvXsEhBZ0FxaY6ViIYcp6OjCyJkIRYVJda-4zFPSvg_7KMhex4TV4Wm4ByUbe1r_PUeaSSCiTca4UTlUKmMgzfffFdqigAL8wB5Nlm_lib2huskUtIlRQpJ6YH5G0R7W5QEdaTElowipqJ2AqM6pvz7un4F-MMJ0MwdkUNRNnGfCpHOxTqsHXO2azfXrGfgBS4=s720">
+<script>try{if(localStorage.getItem('hiraeTheme6')==='dark')document.documentElement.classList.add('dark');}catch(e){}</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&family=Inter:wght@600&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" media="print" onload="this.media='all'">
+<noscript>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&family=Inter:wght@600&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</noscript>
 
-        body {
-            font-family: 'Cairo', sans-serif;
-            background: linear-gradient(135deg, var(--bg-primary), var(--bg-secondary));
-            color: var(--text-primary);
-            line-height: 1.7;
-            transition: background 0.3s, color 0.3s;
-        }
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebSite","@id":"https://ebook.hirae.org/#website","url":"https://ebook.hirae.org/","name":"HIRAE Ebook","alternateName":"مكتبة حراء الإلكترونية","inLanguage":"ar","publisher":{"@id":"https://hirae.org/#org"}},
+{"@type":"Organization","@id":"https://hirae.org/#org","name":"حراء","url":"https://hirae.org/"},
+{"@type":"CollectionPage","name":"مكتبة حراء الإلكترونية","url":"https://ebook.hirae.org/","inLanguage":"ar","isPartOf":{"@id":"https://ebook.hirae.org/#website"}},
+{"@type":"Book","name":"القدر","author":{"@id":"https://hirae.org/#org"},"publisher":{"@id":"https://hirae.org/#org"},"inLanguage":"ar","isAccessibleForFree":true,"description":"رحلة تأملية تأخذ بيدك من قلب الألم إلى شاطئ الرضا، وتعيد تعريف علاقتك بالمصائب والإخفاقات.","workExample":{"@type":"Book","bookFormat":"https://schema.org/EBook","encodingFormat":"application/pdf","url":"https://ebook.hirae.org/qadar.pdf"}},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"حراء","item":"https://hirae.org/"},{"@type":"ListItem","position":2,"name":"HIRAE Ebook","item":"https://ebook.hirae.org/"}]}
+]}
+</script>
 
-        /* Progress Bar */
-        .progress-container {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 4px;
-            background: transparent;
-            z-index: 1001;
-        }
-        .progress-bar {
-            height: 4px;
-            background: var(--accent);
-            width: 0%;
-            transition: width 0.2s;
-        }
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+ --cur:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='36'%3E%3Cdefs%3E%3CradialGradient id='g'%3E%3Cstop offset='0' stop-color='%23fffbe8'/%3E%3Cstop offset='.3' stop-color='%23ffcf5e' stop-opacity='.95'/%3E%3Cstop offset='1' stop-color='%23ffcf5e' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Ccircle cx='18' cy='18' r='17' fill='url(%23g)'/%3E%3Ccircle cx='18' cy='18' r='3.2' fill='%23fff' stroke='%23c98a12' stroke-width='1.2'/%3E%3C/svg%3E");
+ --bg:#f4efe2;--bg2:#ffffff;--ink:#15191d;--muted:#565b5f;--line:rgba(21,25,29,.13);
+ --glow:#a4650a;--glow2:#7c4a05;--on-glow:#ffffff;--hh:62px;
+ --cave:url('https://blogger.googleusercontent.com/img/a/AVvXsEhBZ0FxaY6ViIYcp6OjCyJkIRYVJda-4zFPSvg_7KMhex4TV4Wm4ByUbe1r_PUeaSSCiTca4UTlUKmMgzfffFdqigAL8wB5Nlm_lib2huskUtIlRQpJ6YH5G0R7W5QEdaTElowipqJ2AqM6pvz7un4F-MMJ0MwdkUNRNnGfCpHOxTqsHXO2azfXrGfgBS4=s1600')}
+html.dark{--bg:#0c1216;--bg2:#131c22;--ink:#eee8d7;--muted:#97a3a8;--line:rgba(238,232,215,.12);--glow:#f0c46a;--glow2:#ffe6a8;--on-glow:#1a1204}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;overflow-x:hidden;-webkit-text-size-adjust:100%}
+html,body{cursor:var(--cur) 18 18,auto}
+a,button,[role=button]{cursor:pointer}
+@media(pointer:coarse){html,body,a,button{cursor:auto}}
+body{background:var(--bg);color:var(--ink);font-family:'Cairo',sans-serif;direction:rtl;text-align:right;line-height:1.8;overflow-x:hidden;overflow-x:clip}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:2px solid var(--glow);outline-offset:3px}
+::-webkit-scrollbar{width:8px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:var(--line);border-radius:4px}
+.skip{position:absolute;right:12px;top:-60px;z-index:2000;background:var(--glow);color:var(--on-glow);padding:8px 16px;border-radius:0 0 10px 10px;font-weight:700;text-decoration:none}
+.skip:focus{top:0}
 
-        /* Header */
-        .header {
-            background: var(--header-bg);
-            color: var(--header-text);
-            padding: 18px 0;
-            position: sticky;
-            top: 0;
-            z-index: 100;
-            backdrop-filter: blur(10px);
-        }
-        .header .container {
-            max-width: 1300px;
-            margin: 0 auto;
-            padding: 0 25px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 15px;
-        }
-        .logo {
-            font-size: 1.6rem;
-            font-weight: 800;
-            letter-spacing: -0.5px;
-            font-family: 'Tajawal', sans-serif;
-        }
-        .logo span {
-            color: var(--accent);
-        }
-        .header-actions {
-            display: flex;
-            gap: 15px;
-            align-items: center;
-        }
-        .theme-toggle {
-            background: rgba(255,255,255,0.15);
-            border: none;
-            color: white;
-            width: 40px;
-            height: 40px;
-            border-radius: 50%;
-            cursor: pointer;
-            font-size: 1.2rem;
-            transition: 0.2s;
-        }
-        .theme-toggle:hover {
-            background: var(--accent);
-            transform: rotate(15deg);
-        }
+/* شريط التقدم */
+.progress-container{position:fixed;top:0;left:0;width:100%;height:3px;z-index:1100}
+.progress-bar{height:3px;background:var(--glow);width:0}
 
-        /* Hero */
-        .hero {
-            text-align: center;
-            padding: 60px 20px 50px;
-        }
-        .hero h1 {
-            font-size: 2.5rem;
-            margin-bottom: 15px;
-        }
-        .hero h1 i {
-            color: var(--accent);
-            margin-left: 12px;
-        }
-        .hero p {
-            font-size: 1rem;
-            opacity: 0.85;
-            max-width: 600px;
-            margin: 0 auto;
-        }
+/* الهيدر */
+.header{position:sticky;top:0;z-index:1000;height:var(--hh);display:flex;align-items:center;background:rgba(244,239,226,.88);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:0 4vw}
+html.dark .header{background:rgba(12,18,22,.82)}
+.header-container{display:flex;align-items:center;justify-content:space-between;gap:1rem;width:100%}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo-icon{width:24px;height:24px;border-radius:50%;background:radial-gradient(circle,#fff6d8 0 18%,var(--glow) 32%,transparent 70%)}
+.logo-text{font-family:'Inter',sans-serif;font-weight:600;font-size:1.1rem;letter-spacing:.3em;margin-right:-.3em}
+.logo-sub{font-family:'Inter',sans-serif;font-weight:600;font-size:.75rem;letter-spacing:.2em;color:var(--glow);border:1px solid var(--line);border-radius:40px;padding:2px 12px;direction:ltr}
+.header-actions{display:flex;align-items:center;gap:10px}
+.home-link{color:var(--muted);text-decoration:none;font-size:.95rem;font-weight:600;padding:4px 0;border-bottom:2px solid transparent;transition:.2s}
+.home-link:hover{color:var(--glow);border-bottom-color:var(--glow)}
+.theme-toggle{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--bg2);color:var(--muted);font-size:1rem;display:flex;align-items:center;justify-content:center;transition:.2s}
+.theme-toggle:hover{color:var(--glow);border-color:var(--glow)}
 
-        /* Main Container */
-        .container {
-            max-width: 1300px;
-            margin: 0 auto;
-            padding: 0 25px;
-        }
+/* الغلاف */
+.hero{position:relative;display:flex;align-items:center;min-height:clamp(360px,62vh,560px);background:var(--cave) center 35%/cover #0c1216}
+.hero::before{content:'';position:absolute;inset:0;background:linear-gradient(270deg,rgba(6,10,12,.9) 0%,rgba(6,10,12,.72) 38%,rgba(6,10,12,.2) 78%,rgba(6,10,12,.05) 100%)}
+.hero::after{content:'';position:absolute;inset:auto 0 0 0;height:22%;background:linear-gradient(transparent,var(--bg))}
+.hero-text{position:relative;z-index:2;padding:40px 6vw;max-width:760px;animation:fade 1s both}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.hero h1{font-family:'Amiri',serif;font-size:clamp(2.4rem,5vw,4.2rem);line-height:1.3;font-weight:700;color:#fff6dc;text-shadow:0 2px 18px rgba(0,0,0,.6)}
+.hero h1 i{color:#f0c46a;font-size:.6em;margin-left:14px;vertical-align:middle}
+.hero-verse{margin:1.2rem 0 0;padding:.3rem 1.4rem .3rem 0;border-right:3px solid #f0c46a}
+.hero-verse p{font-family:'Amiri',serif;font-size:clamp(1.3rem,2.4vw,2rem);line-height:1.8;color:#fff6dc;text-shadow:0 2px 18px rgba(0,0,0,.6)}
 
-        /* Library Header */
-        .library-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: baseline;
-            flex-wrap: wrap;
-            margin: 40px 0 25px;
-            border-bottom: 2px solid var(--accent);
-            padding-bottom: 12px;
-        }
-        .library-header h2 {
-            font-size: 1.6rem;
-            font-weight: 700;
-        }
-        .library-header span {
-            background: var(--accent);
-            color: white;
-            padding: 5px 15px;
-            border-radius: 40px;
-            font-size: 0.8rem;
-        }
+/* الرف */
+.container{max-width:1280px;margin:0 auto;padding:0 4vw}
+.library-header{display:flex;align-items:center;flex-wrap:wrap;gap:1rem;margin:34px 0 26px}
+.library-header h2{font-family:'Amiri',serif;font-size:clamp(2rem,4vw,3rem);line-height:1.3;font-weight:700;display:flex;align-items:center;gap:1rem;flex:1}
+.library-header h2 i{color:var(--glow);font-size:1.3rem}
+.library-header h2::after{content:'';flex:1;height:1px;background:var(--line)}
+.library-header span{border:1px solid var(--line);color:var(--muted);padding:4px 16px;border-radius:40px;font-size:.85rem;font-weight:600}
+.library-header span i{color:var(--glow);margin-left:6px}
 
-        /* Books Grid */
-        .books-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
-            gap: 35px;
-            margin-bottom: 50px;
-        }
+.books-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:22px;margin-bottom:50px}
+.book-card{position:relative;background:var(--bg2);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:transform .25s,border-color .25s;animation:fade .6s both}
+.book-card:hover{transform:translateY(-4px);border-color:var(--glow)}
+.book-card::before{content:'';position:absolute;right:0;top:12%;height:20%;width:3px;border-radius:3px;background:var(--glow);opacity:.7;z-index:3;transition:.25s}
+.book-card:hover::before{top:0;height:30%;opacity:1}
+.book-cover{display:flex;align-items:center;justify-content:center;min-height:210px;padding:50px 20px;text-align:center;background:linear-gradient(rgba(8,12,15,.55),rgba(8,12,15,.8)),var(--cave) center/cover #0c1216}
+.book-title-arabic{font-family:'Amiri',serif;font-size:3rem;font-weight:700;line-height:1.4;color:#fff3d2;text-shadow:0 2px 24px rgba(0,0,0,.6)}
+.book-info{padding:22px}
+.book-desc{font-size:.93rem;line-height:1.95;color:var(--muted);text-align:justify;margin-bottom:18px}
+.btn-group{display:flex;flex-wrap:wrap;gap:10px}
+.btn{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 14px;border:1px solid var(--glow);border-radius:40px;background:transparent;color:var(--glow);font-family:'Cairo',sans-serif;font-weight:700;font-size:.82rem;text-decoration:none;transition:.2s}
+.btn:hover{background:var(--glow);color:var(--on-glow)}
+.btn-preview{background:var(--glow);color:var(--on-glow)}
+.btn-preview:hover{filter:brightness(.92)}
+.btn-download{border-color:var(--line);color:var(--ink)}
+.btn-download:hover{border-color:var(--glow);background:transparent;color:var(--glow)}
 
-        /* Book Card */
-        .book-card {
-            background: var(--bg-secondary);
-            border-radius: 28px;
-            overflow: hidden;
-            box-shadow: var(--card-shadow);
-            transition: all 0.3s;
-            animation: fadeIn 0.5s ease;
-        }
-        .book-card:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 25px 45px -12px rgba(0,0,0,0.25);
-        }
-        .book-cover {
-            background: linear-gradient(135deg, #2c3e2b, #1a2a18);
-            padding: 55px 20px;
-            text-align: center;
-            position: relative;
-            min-height: 200px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-        .book-title-arabic {
-            font-size: 3rem;
-            font-weight: 800;
-            color: #f0e2cf;
-            letter-spacing: -1px;
-            text-shadow: 3px 3px 8px rgba(0,0,0,0.3);
-            font-family: 'Amiri', 'Cairo', serif;
-            line-height: 1.3;
-            position: relative;
-            z-index: 2;
-        }
-        .book-info {
-            padding: 22px;
-        }
-        .book-desc {
-            font-size: 0.9rem;
-            line-height: 1.8;
-            margin-bottom: 18px;
-            opacity: 0.9;
-            text-align: justify;
-        }
-        .btn-group {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            margin-top: 10px;
-        }
-        .btn {
-            padding: 10px 14px;
-            border-radius: 44px;
-            font-family: 'Cairo', sans-serif;
-            font-weight: 600;
-            font-size: 0.75rem;
-            cursor: pointer;
-            transition: all 0.2s;
-            text-decoration: none;
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            border: none;
-            flex: 1;
-            justify-content: center;
-        }
-        .btn-preview {
-            background: var(--accent);
-            color: white;
-        }
-        .btn-download {
-            background: var(--bg-primary);
-            color: var(--text-primary);
-            border: 1px solid var(--border-light);
-        }
-        .btn-quotes, .btn-ideas {
-            background: transparent;
-            border: 1px solid var(--accent);
-            color: var(--accent);
-        }
-        .btn-preview:hover, .btn-download:hover, .btn-quotes:hover, .btn-ideas:hover {
-            transform: translateY(-2px);
-            filter: brightness(0.95);
-        }
+/* قسم الفريق */
+.team-section{position:relative;background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:36px 28px;text-align:center;margin:10px 0 44px;border-color:var(--glow);background:linear-gradient(90deg,transparent,rgba(240,196,106,.12),transparent),var(--bg2)}
+.team-section h2{font-family:'Amiri',serif;font-size:1.9rem;font-weight:700;color:var(--glow);margin-bottom:.4rem;line-height:1.5}
+.team-section h2 i{margin-left:8px}
+.team-section p{color:var(--muted)}
+.team-section p+p{margin-top:10px;font-family:'Amiri',serif;font-size:1.3rem;color:var(--ink)}
+.team-section p+p i{color:var(--glow);margin-left:8px}
 
-        /* Modal */
-        .modal {
-            display: none;
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(0,0,0,0.85);
-            z-index: 1000;
-            justify-content: center;
-            align-items: center;
-            backdrop-filter: blur(8px);
-        }
-        .modal-content {
-            background: var(--bg-secondary);
-            border-radius: 28px;
-            padding: 30px;
-            max-width: 500px;
-            width: 90%;
-            max-height: 80vh;
-            overflow-y: auto;
-            animation: fadeInUp 0.3s;
-        }
-        .modal-content h3 {
-            font-size: 1.4rem;
-            margin-bottom: 20px;
-            border-bottom: 2px solid var(--accent);
-            display: inline-block;
-            padding-bottom: 8px;
-        }
-        .modal-content h3 i {
-            color: var(--accent);
-            margin-left: 8px;
-        }
-        .modal-list {
-            list-style: none;
-        }
-        .modal-list li {
-            padding: 14px 0;
-            border-bottom: 1px solid var(--border-light);
-        }
-        .modal-list li:last-child {
-            border-bottom: none;
-        }
-        .close-modal {
-            background: var(--accent);
-            border: none;
-            padding: 12px 25px;
-            border-radius: 40px;
-            cursor: pointer;
-            font-family: 'Cairo', sans-serif;
-            font-weight: 600;
-            margin-top: 20px;
-            width: 100%;
-            color: white;
-            font-size: 1rem;
-        }
+/* التذييل */
+.footer{border-top:1px solid var(--line);text-align:center;padding:30px 4vw;color:var(--muted);font-size:.85rem}
+.footer .motto{display:block;font-family:'Amiri',serif;font-size:1.2rem;color:var(--ink);line-height:1.9;margin-bottom:4px}
+.footer a{color:var(--glow);text-decoration:none;font-weight:600}
 
-        /* Team Section */
-        .team-section {
-            background: var(--bg-secondary);
-            border-radius: 40px;
-            padding: 45px 35px;
-            text-align: center;
-            margin: 40px 0;
-            box-shadow: var(--card-shadow);
-        }
-        .team-section h3 {
-            font-size: 1.6rem;
-            margin-bottom: 12px;
-        }
-        .team-section i {
-            color: var(--accent);
-            margin-left: 8px;
-        }
+/* النافذة */
+.modal{display:none;position:fixed;inset:0;z-index:1200;background:rgba(0,0,0,.6);justify-content:center;align-items:center;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.modal.open{display:flex}
+.modal-content{width:min(520px,92%);max-height:82vh;overflow-y:auto;background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:26px 24px;animation:fade .3s both}
+.modal-content h3{font-family:'Amiri',serif;font-size:1.7rem;line-height:1.5;font-weight:700;color:var(--glow);margin-bottom:.6rem}
+.modal-content h3 i{margin-left:8px;font-size:1.2rem}
+.modal-list{list-style:none}
+.modal-list li{padding:14px 0;border-bottom:1px solid var(--line);font-family:'Amiri',serif;font-size:1.2rem;line-height:1.9}
+.modal-list li:last-child{border-bottom:none}
+.close-modal{width:100%;margin-top:18px;padding:12px 25px;border:1px solid var(--glow);border-radius:40px;background:var(--glow);color:var(--on-glow);font-family:'Cairo',sans-serif;font-weight:700;font-size:1rem;transition:.2s}
+.close-modal:hover{filter:brightness(.92)}
 
-        /* Footer */
-        .footer {
-            background: var(--header-bg);
-            color: var(--header-text);
-            text-align: center;
-            padding: 25px;
-            margin-top: 20px;
-        }
-        .footer a {
-            color: var(--accent);
-            text-decoration: none;
-        }
-
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-        @keyframes fadeInUp {
-            from { opacity: 0; transform: translateY(30px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        @media (max-width: 700px) {
-            .hero h1 { font-size: 1.6rem; }
-            .library-header h2 { font-size: 1.2rem; }
-            .books-grid { grid-template-columns: 1fr; }
-            .book-title-arabic { font-size: 2.2rem; }
-            .btn-group { gap: 8px; }
-            .btn { font-size: 0.7rem; padding: 8px 10px; }
-        }
-    </style>
+@media(max-width:768px){
+ :root{--hh:60px;--cave:url('https://blogger.googleusercontent.com/img/a/AVvXsEhBZ0FxaY6ViIYcp6OjCyJkIRYVJda-4zFPSvg_7KMhex4TV4Wm4ByUbe1r_PUeaSSCiTca4UTlUKmMgzfffFdqigAL8wB5Nlm_lib2huskUtIlRQpJ6YH5G0R7W5QEdaTElowipqJ2AqM6pvz7un4F-MMJ0MwdkUNRNnGfCpHOxTqsHXO2azfXrGfgBS4=s720')}
+ .header{padding:0 14px}
+ .logo-sub,.home-link{display:none}
+ .hero{align-items:flex-end}
+ .hero::before{background:linear-gradient(0deg,rgba(6,10,12,.92) 0%,rgba(6,10,12,.7) 55%,rgba(6,10,12,.3) 100%)}
+ .hero-text{padding:28px 6vw 50px}
+ .books-grid{grid-template-columns:1fr}
+ .book-title-arabic{font-size:2.4rem}
+ .btn{font-size:.78rem;padding:9px 10px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+@media print{.header,.progress-container,.btn-group,.skip{display:none!important}body{background:#fff;color:#000}}
+</style>
 </head>
 <body>
+<a class="skip" href="#library">تخطي إلى المحتوى</a>
 
-<div class="progress-container">
-    <div class="progress-bar" id="progressBar"></div>
-</div>
+<div class="progress-container" aria-hidden="true"><div class="progress-bar" id="progressBar"></div></div>
 
 <header class="header">
-    <div class="container">
-        <div class="logo">HIRAE <span>Ebook</span></div>
-        <div class="header-actions">
-            <button class="theme-toggle" id="themeToggle"><i class="fas fa-moon"></i></button>
-        </div>
+  <div class="header-container">
+    <a class="logo" href="/" aria-label="HIRAE Ebook"><div class="logo-icon" aria-hidden="true"></div><span class="logo-text">H I R A E</span><span class="logo-sub">EBOOK</span></a>
+    <div class="header-actions">
+      <a class="home-link" href="https://hirae.org">المدونة</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="تبديل الوضع الليلي والنهاري"><i class="fas fa-moon" aria-hidden="true"></i></button>
     </div>
+  </div>
 </header>
 
+<main id="library">
 <section class="hero">
-    <h1><i class="fas fa-landmark"></i> مكتبة حراء الإلكترونية</h1>
-    <p>جميع الكتب من إعداد فريق حراء — حيث تُنشر المعرفة بنور الحكمة</p>
+  <div class="hero-text">
+    <h1><i class="fas fa-landmark" aria-hidden="true"></i>مكتبة حراء الإلكترونية</h1>
+    <blockquote class="hero-verse"><p>جميع الكتب من إعداد فريق حراء — حيث تُنشر المعرفة بنور الحكمة</p></blockquote>
+  </div>
 </section>
 
 <div class="container">
-    <div class="library-header">
-        <h2><i class="fas fa-book-open"></i> رف الكتب</h2>
-        <span><i class="fas fa-users"></i> من إعداد فريق حراء</span>
-    </div>
+  <div class="library-header">
+    <h2><i class="fas fa-book-open" aria-hidden="true"></i> رف الكتب</h2>
+    <span><i class="fas fa-users" aria-hidden="true"></i> من إعداد فريق حراء</span>
+  </div>
 
-    <div class="books-grid" id="booksGrid"></div>
+  <div class="books-grid" id="booksGrid">
+    <article class="book-card" data-id="1">
+      <div class="book-cover">
+        <h3 class="book-title-arabic">القَـدَر</h3>
+      </div>
+      <div class="book-info">
+        <p class="book-desc">ليس مجرد كلمات عن القضاء والقدر، بل هو رحلة تأملية تأخذ بيدك من قلب الألم إلى شاطئ الرضا. يخاطب هذا الكتاب ذلك الجزء المحترق بداخلك الذي يسأل: 'لماذا أنا؟'، ويهمس في أذنك: 'لعل الله أراد بك خيرًا لم تره بعد'. بين يديك تجربة روحانية فريدة، تُعيد تعريف علاقتك بالمصائب والإخفاقات، وتجعل من القدر صديقًا حميمًا، لا خصمًا مخيفًا. إنه كتاب يُقرأ بالقلب قبل العين.</p>
+        <div class="btn-group">
+          <a href="qadar.pdf" target="_blank" rel="noopener" type="application/pdf" class="btn btn-preview"><i class="fas fa-eye" aria-hidden="true"></i> معاينة PDF</a>
+          <a href="qadar.pdf" download="القدر.pdf" type="application/pdf" class="btn btn-download"><i class="fas fa-download" aria-hidden="true"></i> تحميل الكتاب</a>
+          <button class="btn btn-quotes" type="button" data-id="1"><i class="fas fa-quote-right" aria-hidden="true"></i> اقتباسات</button>
+          <button class="btn btn-ideas" type="button" data-id="1"><i class="fas fa-lightbulb" aria-hidden="true"></i> أفكار الكتاب</button>
+        </div>
+      </div>
+    </article>
+  </div>
 
-    <div class="team-section">
-        <h3><i class="fas fa-users"></i> فريق حراء</h3>
-        <p>جميع الكتب المتوفرة في مكتبة HIRAE Ebook هي من إعداد وتأليف فريق حراء العلمي والثقافي.</p>
-        <p style="margin-top: 10px;"><i class="fas fa-feather-alt"></i> حراء .. منارة الفكر</p>
-    </div>
+  <section class="team-section">
+    <h2><i class="fas fa-users" aria-hidden="true"></i> فريق حراء</h2>
+    <p>جميع الكتب المتوفرة في مكتبة HIRAE Ebook هي من إعداد وتأليف فريق حراء العلمي والثقافي.</p>
+    <p><i class="fas fa-feather-alt" aria-hidden="true"></i> حراء .. منارة الفكر</p>
+  </section>
 </div>
+</main>
 
 <footer class="footer">
-    <p>© 2026 HIRAE Ebook — جميع الحقوق محفوظة | إعداد فريق حراء | <a href="https://hirae.org">hirae.org</a></p>
+  <span class="motto">إن رأيت في الموقع ما يسرّك فصلِّ على رسول الله ﷺ</span>
+  <p>© 2026 HIRAE Ebook — جميع الحقوق محفوظة | إعداد فريق حراء | <a href="https://hirae.org">hirae.org</a></p>
 </footer>
 
-<!-- Modal -->
-<div id="infoModal" class="modal">
-    <div class="modal-content">
-        <h3 id="modalTitle"><i class="fas fa-quote-right"></i> اقتباسات</h3>
-        <div id="modalBody"></div>
-        <button class="close-modal" id="closeModal">إغلاق</button>
-    </div>
+<div id="infoModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-content">
+    <h3 id="modalTitle"><i class="fas fa-quote-right" aria-hidden="true"></i> اقتباسات</h3>
+    <div id="modalBody"></div>
+    <button class="close-modal" id="closeModal" type="button">إغلاق</button>
+  </div>
 </div>
 
 <script>
-    // ========================================
-    // 📚 قاعدة بيانات الكتب
-    // ========================================
-    const booksData = [
-        {
-            id: 1,
-            title: "القَـدَر",
-            description: "ليس مجرد كلمات عن القضاء والقدر، بل هو رحلة تأملية تأخذ بيدك من قلب الألم إلى شاطئ الرضا. يخاطب هذا الكتاب ذلك الجزء المحترق بداخلك الذي يسأل: 'لماذا أنا؟'، ويهمس في أذنك: 'لعل الله أراد بك خيرًا لم تره بعد'. بين يديك تجربة روحانية فريدة، تُعيد تعريف علاقتك بالمصائب والإخفاقات، وتجعل من القدر صديقًا حميمًا، لا خصمًا مخيفًا. إنه كتاب يُقرأ بالقلب قبل العين.",
-            pdfFile: "qadar.pdf",
-            author: "فريق حراء",
-            quotes: [
-                "فالله لا يكتب شيئًا ليحطمك... بل ليصنعك.",
-                "القدر ليس مسمارًا في نعشك، بل حجرًا في بنائك.",
-                "كم مرة مُنعت عن شيء فحزنت... ثم شكرت الله لأنه لم يحدث؟",
-                "الرضا ليس حالة... بل تدريب طويل.",
-                "الصبر ليس انتظارًا سلبيًا للعاصفة... هو أن توقد شمعة الرجاء.",
-                "الحمد لله الذي منع، ففي المَنِع كانت العطية.",
-                "خروج شخص من حياتك كان رحمة، كما كان دخول شخص آخر حكمة.",
-                "لست مجرد قارئٍ سلبي في كتاب قدرك، بل كاتبٌ مشارك بقلم اختيارك.",
-                "عندما يصل قلبك لهذا الفهم... تدرك أن كل شيء كان يسير نحوك، لا ضدك."
-            ],
-            ideas: [
-                { title: "لماذا يحدث هذا لي؟", summary: "الألم نفسه ليس هو المشكلة، بل علاقتك به. تغيير السؤال يغير حياتك." },
-                { title: "الصبر ليس انتظارًا", summary: "الصبر الحقيقي هو أن تستمر في الفعل الإيجابي رغم الظروف القاسية." },
-                { title: "الحرمان عين العطاء", summary: "قل الحمد لله ليس فقط على ما أُعطيت، بل على ما مُنعت أيضًا." },
-                { title: "أنت كاتب مشارك", summary: "أنت لا تستطيع أن تمنع العاصفة، لكنك تستطيع أن تختار رد فعلك." },
-                { title: "الهدف النهائي من القدر", summary: "لن ينمو الإنسان في أرض الراحة، بل في أرض الابتلاءات." }
-            ]
-        }
-    ];
-
-    function renderBooks() {
-        const grid = document.getElementById('booksGrid');
-        if (!grid) return;
-        grid.innerHTML = '';
-
-        booksData.forEach(book => {
-            const card = document.createElement('div');
-            card.className = 'book-card';
-            
-            card.innerHTML = `
-                <div class="book-cover">
-                    <div class="book-title-arabic">${book.title}</div>
-                </div>
-                <div class="book-info">
-                    <div class="book-desc">${book.description}</div>
-                    <div class="btn-group">
-                        <a href="${book.pdfFile}" target="_blank" class="btn btn-preview"><i class="fas fa-eye"></i> معاينة PDF</a>
-                        <a href="${book.pdfFile}" download="${book.title.replace(/\s/g, '_')}.pdf" class="btn btn-download"><i class="fas fa-download"></i> تحميل الكتاب</a>
-                        <button class="btn btn-quotes" data-id="${book.id}"><i class="fas fa-quote-right"></i> اقتباسات</button>
-                        <button class="btn btn-ideas" data-id="${book.id}"><i class="fas fa-lightbulb"></i> أفكار الكتاب</button>
-                    </div>
-                </div>
-            `;
-            grid.appendChild(card);
-        });
-
-        document.querySelectorAll('.btn-quotes').forEach(btn => {
-            btn.addEventListener('click', () => {
-                const id = parseInt(btn.getAttribute('data-id'));
-                const book = booksData.find(b => b.id === id);
-                if (book && book.quotes) {
-                    showModal(`اقتباسات من ${book.title}`, book.quotes, 'quote');
-                }
-            });
-        });
-
-        document.querySelectorAll('.btn-ideas').forEach(btn => {
-            btn.addEventListener('click', () => {
-                const id = parseInt(btn.getAttribute('data-id'));
-                const book = booksData.find(b => b.id === id);
-                if (book && book.ideas) {
-                    showModal(`أفكار من ${book.title}`, book.ideas, 'idea');
-                }
-            });
-        });
+(function () {
+  var booksData = {
+    1: {
+      title: "القَـدَر",
+      quotes: [
+        "فالله لا يكتب شيئًا ليحطمك... بل ليصنعك.",
+        "القدر ليس مسمارًا في نعشك، بل حجرًا في بنائك.",
+        "كم مرة مُنعت عن شيء فحزنت... ثم شكرت الله لأنه لم يحدث؟",
+        "الرضا ليس حالة... بل تدريب طويل.",
+        "الصبر ليس انتظارًا سلبيًا للعاصفة... هو أن توقد شمعة الرجاء.",
+        "الحمد لله الذي منع، ففي المَنِع كانت العطية.",
+        "خروج شخص من حياتك كان رحمة، كما كان دخول شخص آخر حكمة.",
+        "لست مجرد قارئٍ سلبي في كتاب قدرك، بل كاتبٌ مشارك بقلم اختيارك.",
+        "عندما يصل قلبك لهذا الفهم... تدرك أن كل شيء كان يسير نحوك، لا ضدك."
+      ],
+      ideas: [
+        { title: "لماذا يحدث هذا لي؟", summary: "الألم نفسه ليس هو المشكلة، بل علاقتك به. تغيير السؤال يغير حياتك." },
+        { title: "الصبر ليس انتظارًا", summary: "الصبر الحقيقي هو أن تستمر في الفعل الإيجابي رغم الظروف القاسية." },
+        { title: "الحرمان عين العطاء", summary: "قل الحمد لله ليس فقط على ما أُعطيت، بل على ما مُنعت أيضًا." },
+        { title: "أنت كاتب مشارك", summary: "أنت لا تستطيع أن تمنع العاصفة، لكنك تستطيع أن تختار رد فعلك." },
+        { title: "الهدف النهائي من القدر", summary: "لن ينمو الإنسان في أرض الراحة، بل في أرض الابتلاءات." }
+      ]
     }
+  };
 
-    function showModal(title, items, type) {
-        const modal = document.getElementById('infoModal');
-        const modalTitle = document.getElementById('modalTitle');
-        const modalBody = document.getElementById('modalBody');
-        
-        modalTitle.innerHTML = type === 'quote' ? `<i class="fas fa-quote-right"></i> ${title}` : `<i class="fas fa-lightbulb"></i> ${title}`;
-        
-        if (type === 'quote') {
-            modalBody.innerHTML = `<ul class="modal-list">${items.map(q => `<li><i class="fas fa-quote-right" style="color:var(--accent); margin-left:10px;"></i> ${q}</li>`).join('')}</ul>`;
-        } else {
-            modalBody.innerHTML = `<ul class="modal-list">${items.map(idea => `<li><strong><i class="fas fa-star" style="color:var(--accent); margin-left:10px;"></i> ${idea.title}</strong><br><span style="font-size:0.85rem; opacity:0.8; display:block; margin-top:6px;">${idea.summary}</span></li>`).join('')}</ul>`;
-        }
-        
-        modal.style.display = 'flex';
+  var doc = document, root = doc.documentElement, body = doc.body;
+  var modal = doc.getElementById('infoModal'), mTitle = doc.getElementById('modalTitle'), mBody = doc.getElementById('modalBody'), closeBtn = doc.getElementById('closeModal'), lastBtn = null;
+
+  function esc(t) { var d = doc.createElement('div'); d.textContent = t; return d.innerHTML; }
+
+  function showModal(title, items, type, trigger) {
+    lastBtn = trigger;
+    mTitle.innerHTML = '<i class="fas fa-' + (type === 'quote' ? 'quote-right' : 'lightbulb') + '" aria-hidden="true"></i> ' + esc(title);
+    if (type === 'quote') {
+      mBody.innerHTML = '<ul class="modal-list">' + items.map(function (q) {
+        return '<li><i class="fas fa-quote-right" aria-hidden="true" style="color:var(--glow);margin-left:10px;font-size:.8em"></i> ' + esc(q) + '</li>';
+      }).join('') + '</ul>';
+    } else {
+      mBody.innerHTML = '<ul class="modal-list">' + items.map(function (i) {
+        return '<li><strong style="color:var(--glow)"><i class="fas fa-star" aria-hidden="true" style="margin-left:10px;font-size:.8em"></i> ' + esc(i.title) + '</strong><span style="display:block;margin-top:4px;color:var(--muted)">' + esc(i.summary) + '</span></li>';
+      }).join('') + '</ul>';
     }
+    modal.classList.add('open');
+    closeBtn.focus();
+  }
+  function closeModal() {
+    modal.classList.remove('open');
+    if (lastBtn) lastBtn.focus();
+  }
 
-    window.addEventListener('scroll', () => {
-        const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
-        const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-        const scrolled = (winScroll / height) * 100;
-        document.getElementById('progressBar').style.width = scrolled + '%';
+  doc.querySelectorAll('.btn-quotes, .btn-ideas').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var book = booksData[btn.getAttribute('data-id')];
+      if (!book) return;
+      if (btn.classList.contains('btn-quotes')) showModal('اقتباسات من ' + book.title, book.quotes, 'quote', btn);
+      else showModal('أفكار من ' + book.title, book.ideas, 'idea', btn);
     });
+  });
+  closeBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
+  doc.addEventListener('keydown', function (e) { if (e.key === 'Escape' && modal.classList.contains('open')) closeModal(); });
 
-    const themeToggle = document.getElementById('themeToggle');
-    const body = document.body;
-    if (localStorage.getItem('theme') === 'dark') {
-        body.classList.add('dark');
-        themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
-    }
-    themeToggle.addEventListener('click', () => {
-        body.classList.toggle('dark');
-        if (body.classList.contains('dark')) {
-            localStorage.setItem('theme', 'dark');
-            themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
-        } else {
-            localStorage.setItem('theme', 'light');
-            themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
-        }
-    });
+  var bar = doc.getElementById('progressBar'), tick = false;
+  function onScroll() {
+    tick = false;
+    var h = root.scrollHeight - root.clientHeight;
+    if (h > 0) bar.style.width = ((body.scrollTop || root.scrollTop) / h * 100) + '%';
+  }
+  window.addEventListener('scroll', function () { if (!tick) { tick = true; requestAnimationFrame(onScroll); } }, { passive: true });
 
-    const closeModalBtn = document.getElementById('closeModal');
-    const modal = document.getElementById('infoModal');
-    closeModalBtn.addEventListener('click', () => { modal.style.display = 'none'; });
-    window.addEventListener('click', (e) => { if (e.target === modal) modal.style.display = 'none'; });
-
-    renderBooks();
+  var toggle = doc.getElementById('themeToggle'), tc = doc.querySelector('meta[name=theme-color]');
+  function paint() {
+    var dark = root.classList.contains('dark');
+    toggle.innerHTML = '<i class="fas fa-' + (dark ? 'sun' : 'moon') + '" aria-hidden="true"></i>';
+    if (tc) tc.setAttribute('content', dark ? '#0c1216' : '#f4efe2');
+  }
+  paint();
+  toggle.addEventListener('click', function () {
+    root.classList.toggle('dark');
+    try { localStorage.setItem('hiraeTheme6', root.classList.contains('dark') ? 'dark' : 'light'); } catch (e) {}
+    paint();
+  });
+})();
 </script>
 </body>
 </html>
