@@ -136,7 +136,7 @@ html.dark .header{background:rgba(12,18,22,.82)}
 .footer a{color:var(--glow);text-decoration:none;font-weight:600}
 
 /* النافذة: تطلع من الأسفل */
-.modal{position:fixed;inset:0;z-index:1200;display:flex;justify-content:center;align-items:flex-end;background:rgba(5,9,12,.62);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);opacity:0;visibility:hidden;transition:opacity .3s,visibility 0s .4s}
+.modal{position:fixed;inset:0;z-index:1200;display:flex;justify-content:center;align-items:flex-end;background:rgba(5,9,12,.72);opacity:0;visibility:hidden;transition:opacity .3s,visibility 0s .4s}
 .modal.open{opacity:1;visibility:visible;transition:opacity .3s}
 .modal-content{display:flex;flex-direction:column;width:min(640px,100%);max-height:85vh;max-height:85dvh;background:var(--bg2);border:1px solid var(--line);border-top:3px solid var(--glow);border-bottom:0;border-radius:28px 28px 0 0;box-shadow:0 -18px 50px rgba(0,0,0,.35);transform:translateY(100%);transition:transform .4s cubic-bezier(.22,.9,.3,1)}
 .modal.open .modal-content{transform:none}
@@ -146,10 +146,10 @@ html.dark .header{background:rgba(12,18,22,.82)}
 .modal-head h3 i{margin-left:8px;font-size:1.1rem}
 .close-modal{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:1.05rem;transition:.2s}
 .close-modal:hover{background:var(--glow);border-color:var(--glow);color:var(--on-glow)}
-#modalBody{overflow-y:auto;overscroll-behavior:contain;padding:16px 18px calc(22px + env(safe-area-inset-bottom))}
+#modalBody{flex:1 1 auto;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;touch-action:pan-y;overscroll-behavior:contain;padding:16px 18px calc(22px + env(safe-area-inset-bottom))}
 .modal-list{list-style:none;display:grid;gap:12px}
 .modal-list li{padding:14px 18px;background:var(--bg);border:1px solid var(--line);border-right:3px solid var(--glow);border-radius:14px;font-family:'Amiri',serif;font-size:1.2rem;line-height:1.9}
-body.locked{overflow:hidden}
+html.locked,html.locked body{overflow:hidden}
 
 @media(max-width:768px){
  :root{--hh:60px;--cave:url('https://blogger.googleusercontent.com/img/a/AVvXsEhBZ0FxaY6ViIYcp6OjCyJkIRYVJda-4zFPSvg_7KMhex4TV4Wm4ByUbe1r_PUeaSSCiTca4UTlUKmMgzfffFdqigAL8wB5Nlm_lib2huskUtIlRQpJ6YH5G0R7W5QEdaTElowipqJ2AqM6pvz7un4F-MMJ0MwdkUNRNnGfCpHOxTqsHXO2azfXrGfgBS4=s720')}
@@ -159,8 +159,8 @@ body.locked{overflow:hidden}
  .logo-sub{font-size:.6rem;letter-spacing:.1em;padding:1px 7px}
  .logo-icon{width:20px;height:20px}
  .header-actions{gap:7px}
- .site-link{height:38px;padding:0 12px;gap:6px;font-size:.76rem}
- .site-link .arrow{display:none}
+ .site-link{width:38px;height:38px;padding:0;justify-content:center;border-radius:50%;font-size:1rem}
+ .site-link span,.site-link .arrow{display:none}
  .theme-toggle{width:38px;height:38px}
  .hero{align-items:flex-end}
  .hero::before{background:linear-gradient(0deg,rgba(6,10,12,.92) 0%,rgba(6,10,12,.7) 55%,rgba(6,10,12,.3) 100%)}
@@ -170,7 +170,6 @@ body.locked{overflow:hidden}
  .book-title-arabic{font-size:2.4rem}
  .btn{font-size:.78rem;padding:9px 10px}
 }
-@media(max-width:359px){.site-link i{display:none}.logo-icon{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.scroll-cue{animation:none!important}*,*::before,*::after{animation:none!important;transition:none!important}}
 @media print{.header,.progress-container,.btn-group,.skip{display:none!important}body{background:#fff;color:#000}}
 </style>
@@ -184,7 +183,7 @@ body.locked{overflow:hidden}
   <div class="header-container">
     <a class="logo" href="/" aria-label="HIRAE Ebook"><span class="logo-sub">EBOOK</span><span class="logo-icon" aria-hidden="true"></span><span class="logo-text">H I R A E</span></a>
     <div class="header-actions">
-      <a class="site-link" href="https://hirae.org"><i class="fas fa-globe" aria-hidden="true"></i><span>الموقع الرسمي</span><i class="fas fa-arrow-left arrow" aria-hidden="true"></i></a>
+      <a class="site-link" href="https://hirae.org" aria-label="الموقع الرسمي" title="الموقع الرسمي"><i class="fas fa-globe" aria-hidden="true"></i><span>الموقع الرسمي</span><i class="fas fa-arrow-left arrow" aria-hidden="true"></i></a>
       <button class="theme-toggle" id="themeToggle" type="button" aria-label="تبديل الوضع الليلي والنهاري"><i class="fas fa-moon" aria-hidden="true"></i></button>
     </div>
   </div>
@@ -289,12 +288,12 @@ body.locked{overflow:hidden}
     }
     mBody.scrollTop = 0;
     modal.classList.add('open');
-    body.classList.add('locked');
+    root.classList.add('locked');
     closeBtn.focus();
   }
   function closeModal() {
     modal.classList.remove('open');
-    body.classList.remove('locked');
+    root.classList.remove('locked');
     if (lastBtn) lastBtn.focus();
   }
 
