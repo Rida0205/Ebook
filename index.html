@@ -72,12 +72,14 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--glow);outline-offse
 html.dark .header{background:rgba(12,18,22,.82)}
 .header-container{display:flex;align-items:center;justify-content:space-between;gap:1rem;width:100%}
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none}
-.logo-icon{width:24px;height:24px;border-radius:50%;background:radial-gradient(circle,#fff6d8 0 18%,var(--glow) 32%,transparent 70%)}
+.logo-icon{flex:none;width:24px;height:24px;border-radius:50%;background:radial-gradient(circle,#fff6d8 0 18%,var(--glow) 32%,transparent 70%)}
 .logo-text{font-family:'Inter',sans-serif;font-weight:600;font-size:1.1rem;letter-spacing:.3em;margin-right:-.3em}
 .logo-sub{font-family:'Inter',sans-serif;font-weight:600;font-size:.75rem;letter-spacing:.2em;color:var(--glow);border:1px solid var(--line);border-radius:40px;padding:2px 12px;direction:ltr}
 .header-actions{display:flex;align-items:center;gap:10px}
-.home-link{color:var(--muted);text-decoration:none;font-size:.95rem;font-weight:600;padding:4px 0;border-bottom:2px solid transparent;transition:.2s}
-.home-link:hover{color:var(--glow);border-bottom-color:var(--glow)}
+.site-link{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 18px;border-radius:40px;background:linear-gradient(135deg,var(--glow),var(--glow2));color:var(--on-glow);text-decoration:none;font-weight:700;font-size:.88rem;white-space:nowrap;box-shadow:0 4px 14px rgba(164,101,10,.28);transition:transform .2s,box-shadow .2s}
+.site-link:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(164,101,10,.38)}
+.site-link .arrow{font-size:.75rem;transition:transform .2s}
+.site-link:hover .arrow{transform:translateX(-4px)}
 .theme-toggle{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--bg2);color:var(--muted);font-size:1rem;display:flex;align-items:center;justify-content:center;transition:.2s}
 .theme-toggle:hover{color:var(--glow);border-color:var(--glow)}
 
@@ -111,9 +113,8 @@ html.dark .header{background:rgba(12,18,22,.82)}
 .book-card:hover::before{top:0;height:30%;opacity:1}
 .book-cover{display:flex;align-items:center;justify-content:center;min-height:210px;padding:50px 20px;text-align:center;background:linear-gradient(rgba(8,12,15,.55),rgba(8,12,15,.8)),var(--cave) center/cover #0c1216}
 .book-title-arabic{font-family:'Amiri',serif;font-size:3rem;font-weight:700;line-height:1.4;color:#fff3d2;text-shadow:0 2px 24px rgba(0,0,0,.6)}
-.book-info{padding:22px}
-.book-desc{font-size:.93rem;line-height:1.95;color:var(--muted);text-align:justify;margin-bottom:18px}
-.btn-group{display:flex;flex-wrap:wrap;gap:10px}
+.book-info{padding:18px}
+.btn-group{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .btn{flex:1;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 14px;border:1px solid var(--glow);border-radius:40px;background:transparent;color:var(--glow);font-family:'Cairo',sans-serif;font-weight:700;font-size:.82rem;text-decoration:none;transition:.2s}
 .btn:hover{background:var(--glow);color:var(--on-glow)}
 .btn-preview{background:var(--glow);color:var(--on-glow)}
@@ -134,22 +135,33 @@ html.dark .header{background:rgba(12,18,22,.82)}
 .footer .motto{display:block;font-family:'Amiri',serif;font-size:1.2rem;color:var(--ink);line-height:1.9;margin-bottom:4px}
 .footer a{color:var(--glow);text-decoration:none;font-weight:600}
 
-/* النافذة */
-.modal{display:none;position:fixed;inset:0;z-index:1200;background:rgba(0,0,0,.6);justify-content:center;align-items:center;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
-.modal.open{display:flex}
-.modal-content{width:min(520px,92%);max-height:82vh;overflow-y:auto;background:var(--bg2);border:1px solid var(--line);border-radius:20px;padding:26px 24px;animation:fade .3s both}
-.modal-content h3{font-family:'Amiri',serif;font-size:1.7rem;line-height:1.5;font-weight:700;color:var(--glow);margin-bottom:.6rem}
-.modal-content h3 i{margin-left:8px;font-size:1.2rem}
-.modal-list{list-style:none}
-.modal-list li{padding:14px 0;border-bottom:1px solid var(--line);font-family:'Amiri',serif;font-size:1.2rem;line-height:1.9}
-.modal-list li:last-child{border-bottom:none}
-.close-modal{width:100%;margin-top:18px;padding:12px 25px;border:1px solid var(--glow);border-radius:40px;background:var(--glow);color:var(--on-glow);font-family:'Cairo',sans-serif;font-weight:700;font-size:1rem;transition:.2s}
-.close-modal:hover{filter:brightness(.92)}
+/* النافذة: تطلع من الأسفل */
+.modal{position:fixed;inset:0;z-index:1200;display:flex;justify-content:center;align-items:flex-end;background:rgba(5,9,12,.62);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);opacity:0;visibility:hidden;transition:opacity .3s,visibility 0s .4s}
+.modal.open{opacity:1;visibility:visible;transition:opacity .3s}
+.modal-content{display:flex;flex-direction:column;width:min(640px,100%);max-height:85vh;max-height:85dvh;background:var(--bg2);border:1px solid var(--line);border-top:3px solid var(--glow);border-bottom:0;border-radius:28px 28px 0 0;box-shadow:0 -18px 50px rgba(0,0,0,.35);transform:translateY(100%);transition:transform .4s cubic-bezier(.22,.9,.3,1)}
+.modal.open .modal-content{transform:none}
+.modal-head{position:relative;display:flex;align-items:center;gap:12px;padding:24px 22px 14px;border-bottom:1px solid var(--line);touch-action:none}
+.modal-head::before{content:'';position:absolute;top:9px;left:50%;width:44px;height:5px;margin-left:-22px;border-radius:5px;background:var(--line)}
+.modal-head h3{flex:1;font-family:'Amiri',serif;font-size:1.5rem;line-height:1.6;font-weight:700;color:var(--glow)}
+.modal-head h3 i{margin-left:8px;font-size:1.1rem}
+.close-modal{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:1.05rem;transition:.2s}
+.close-modal:hover{background:var(--glow);border-color:var(--glow);color:var(--on-glow)}
+#modalBody{overflow-y:auto;overscroll-behavior:contain;padding:16px 18px calc(22px + env(safe-area-inset-bottom))}
+.modal-list{list-style:none;display:grid;gap:12px}
+.modal-list li{padding:14px 18px;background:var(--bg);border:1px solid var(--line);border-right:3px solid var(--glow);border-radius:14px;font-family:'Amiri',serif;font-size:1.2rem;line-height:1.9}
+body.locked{overflow:hidden}
 
 @media(max-width:768px){
  :root{--hh:60px;--cave:url('https://blogger.googleusercontent.com/img/a/AVvXsEhBZ0FxaY6ViIYcp6OjCyJkIRYVJda-4zFPSvg_7KMhex4TV4Wm4ByUbe1r_PUeaSSCiTca4UTlUKmMgzfffFdqigAL8wB5Nlm_lib2huskUtIlRQpJ6YH5G0R7W5QEdaTElowipqJ2AqM6pvz7un4F-MMJ0MwdkUNRNnGfCpHOxTqsHXO2azfXrGfgBS4=s720')}
  .header{padding:0 14px}
- .logo-sub,.home-link{display:none}
+ .logo{gap:7px}
+ .logo-text{font-size:.9rem;letter-spacing:.14em;margin-right:-.14em;white-space:nowrap}
+ .logo-sub{font-size:.6rem;letter-spacing:.1em;padding:1px 7px}
+ .logo-icon{width:20px;height:20px}
+ .header-actions{gap:7px}
+ .site-link{height:38px;padding:0 12px;gap:6px;font-size:.76rem}
+ .site-link .arrow{display:none}
+ .theme-toggle{width:38px;height:38px}
  .hero{align-items:flex-end}
  .hero::before{background:linear-gradient(0deg,rgba(6,10,12,.92) 0%,rgba(6,10,12,.7) 55%,rgba(6,10,12,.3) 100%)}
  .hero-text{padding:28px 6vw 76px}
@@ -158,6 +170,7 @@ html.dark .header{background:rgba(12,18,22,.82)}
  .book-title-arabic{font-size:2.4rem}
  .btn{font-size:.78rem;padding:9px 10px}
 }
+@media(max-width:359px){.site-link i{display:none}.logo-icon{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.scroll-cue{animation:none!important}*,*::before,*::after{animation:none!important;transition:none!important}}
 @media print{.header,.progress-container,.btn-group,.skip{display:none!important}body{background:#fff;color:#000}}
 </style>
@@ -169,9 +182,9 @@ html.dark .header{background:rgba(12,18,22,.82)}
 
 <header class="header">
   <div class="header-container">
-    <a class="logo" href="/" aria-label="HIRAE Ebook"><div class="logo-icon" aria-hidden="true"></div><span class="logo-text">H I R A E</span><span class="logo-sub">EBOOK</span></a>
+    <a class="logo" href="/" aria-label="HIRAE Ebook"><span class="logo-sub">EBOOK</span><span class="logo-icon" aria-hidden="true"></span><span class="logo-text">H I R A E</span></a>
     <div class="header-actions">
-      <a class="home-link" href="https://hirae.org">المدونة</a>
+      <a class="site-link" href="https://hirae.org"><i class="fas fa-globe" aria-hidden="true"></i><span>الموقع الرسمي</span><i class="fas fa-arrow-left arrow" aria-hidden="true"></i></a>
       <button class="theme-toggle" id="themeToggle" type="button" aria-label="تبديل الوضع الليلي والنهاري"><i class="fas fa-moon" aria-hidden="true"></i></button>
     </div>
   </div>
@@ -198,7 +211,6 @@ html.dark .header{background:rgba(12,18,22,.82)}
         <h3 class="book-title-arabic">القَـدَر</h3>
       </div>
       <div class="book-info">
-        <p class="book-desc">ليس مجرد كلمات عن القضاء والقدر، بل هو رحلة تأملية تأخذ بيدك من قلب الألم إلى شاطئ الرضا. يخاطب هذا الكتاب ذلك الجزء المحترق بداخلك الذي يسأل: 'لماذا أنا؟'، ويهمس في أذنك: 'لعل الله أراد بك خيرًا لم تره بعد'. بين يديك تجربة روحانية فريدة، تُعيد تعريف علاقتك بالمصائب والإخفاقات، وتجعل من القدر صديقًا حميمًا، لا خصمًا مخيفًا. إنه كتاب يُقرأ بالقلب قبل العين.</p>
         <div class="btn-group">
           <a href="qadar.pdf" target="_blank" rel="noopener" type="application/pdf" class="btn btn-preview"><i class="fas fa-eye" aria-hidden="true"></i> معاينة PDF</a>
           <a href="qadar.pdf" download="القدر.pdf" type="application/pdf" class="btn btn-download"><i class="fas fa-download" aria-hidden="true"></i> تحميل الكتاب</a>
@@ -224,9 +236,11 @@ html.dark .header{background:rgba(12,18,22,.82)}
 
 <div id="infoModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
   <div class="modal-content">
-    <h3 id="modalTitle"><i class="fas fa-quote-right" aria-hidden="true"></i> اقتباسات</h3>
+    <div class="modal-head" id="modalHead">
+      <h3 id="modalTitle"><i class="fas fa-quote-right" aria-hidden="true"></i> اقتباسات</h3>
+      <button class="close-modal" id="closeModal" type="button" aria-label="إغلاق"><i class="fas fa-times" aria-hidden="true"></i></button>
+    </div>
     <div id="modalBody"></div>
-    <button class="close-modal" id="closeModal" type="button">إغلاق</button>
   </div>
 </div>
 
@@ -273,11 +287,14 @@ html.dark .header{background:rgba(12,18,22,.82)}
         return '<li><strong style="color:var(--glow)"><i class="fas fa-star" aria-hidden="true" style="margin-left:10px;font-size:.8em"></i> ' + esc(i.title) + '</strong><span style="display:block;margin-top:4px;color:var(--muted)">' + esc(i.summary) + '</span></li>';
       }).join('') + '</ul>';
     }
+    mBody.scrollTop = 0;
     modal.classList.add('open');
+    body.classList.add('locked');
     closeBtn.focus();
   }
   function closeModal() {
     modal.classList.remove('open');
+    body.classList.remove('locked');
     if (lastBtn) lastBtn.focus();
   }
 
@@ -292,6 +309,23 @@ html.dark .header{background:rgba(12,18,22,.82)}
   closeBtn.addEventListener('click', closeModal);
   modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
   doc.addEventListener('keydown', function (e) { if (e.key === 'Escape' && modal.classList.contains('open')) closeModal(); });
+
+  /* السحب إلى الأسفل للإغلاق */
+  var head = doc.getElementById('modalHead'), sheet = head.parentNode, startY = null, dy = 0;
+  head.addEventListener('touchstart', function (e) { startY = e.touches[0].clientY; dy = 0; sheet.style.transition = 'none'; }, { passive: true });
+  head.addEventListener('touchmove', function (e) {
+    if (startY === null) return;
+    dy = Math.max(0, e.touches[0].clientY - startY);
+    sheet.style.transform = 'translateY(' + dy + 'px)';
+  }, { passive: true });
+  function endDrag() {
+    if (startY === null) return;
+    startY = null;
+    sheet.style.transition = sheet.style.transform = '';
+    if (dy > 90) closeModal();
+  }
+  head.addEventListener('touchend', endDrag);
+  head.addEventListener('touchcancel', endDrag);
 
   var bar = doc.getElementById('progressBar'), tick = false;
   function onScroll() {
